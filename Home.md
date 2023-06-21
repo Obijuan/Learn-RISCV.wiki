@@ -10,5 +10,7 @@ Ya tengo un programa simple para imprimir caracteres (`01-transiter.s`). Las fun
 
 Para ponerlo en marcha hay que arrancar la herramienta del Keyboard and dipslay MMIO emulator. Ensamblar el programa, pinchar RESET en el emulador (NO EN EL RARS) y ejecutar. En la consola del emulador se mosgtrara el mensaje `HI`
 
+Listo! Ya tengo la función de impresión implementada!  (`02-print.s`)
+
 
 
