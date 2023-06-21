@@ -12,5 +12,8 @@ Para ponerlo en marcha hay que arrancar la herramienta del Keyboard and dipslay 
 
 Listo! Ya tengo la función de impresión implementada!  (`02-print.s`)
 
+Funcion de lectura funcionando!! (`03-key.s`)
+
+
 
 
