@@ -14,6 +14,34 @@ Listo! Ya tengo la función de impresión implementada!  (`02-print.s`)
 
 Funcion de lectura funcionando!! (`03-key.s`)
 
+## 2024-11-13
 
+### Emulador de Risc-V
+
+Con la idea de hacer un ensamblador en Forth, que genere directamente código máquina, necesito evaluar un emulador de RV32I que sea sencillo... Veo que hay muchas alternativas, pero tengo que encontrar una que me sirva
+
+Esta es una opción:
+
+* https://github.com/sysprog21/rv32emu
+
+Pero lo veo demasiado complejo... no tengo claro si acepta fichero .bin con código máquina crudo (ni elf ni leches)...
+
+He creado con el rars este programa: addi.s:
+
+```asm
+  addi x1,x0,0xaa
+```
+
+Y he generado el fichero con el código máquina: addi.bin
+
+Lo intento ejecutar con rv32emu, pero no lo consigo porque espera un elf:
+
+```
+obijuan@JANEL:~/Develop/rv32emu$ ./build/rv32emu addi.bin 
+rv32emu: src/riscv.c:231: rv_create: Assertion `elf && elf_open(elf, (attr->data.user)->elf_program)' failed.
+Aborted (core dumped)
+```
+
+Este emulador tiene buena pinta, pero no me vale para hacer cosas básicas
 
 
