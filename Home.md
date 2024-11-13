@@ -61,3 +61,48 @@ Es una putada porque NO es opensource... vaya mierda....
 
 Este emulador es buenísimo, y corre linux. En su momento lo he probado...PERO me da la sensación de que hay que pasarle un ELF... Tengo que probarlo. Le he dado a compilar pero parece que se está bajando las fuentes del kernel y lo está compilando!!!
 
+```bash
+obijuan@JANEL:~/Develop/mini-rv32ima$ make testdlimage
+make -C mini-rv32ima testdlimage
+make[1]: Entering directory '/home/obijuan/Develop/mini-rv32ima/mini-rv32ima'
+./mini-rv32ima -f DownloadedImage
+[    0.000000] Linux version 6.1.14 (cnlohr@cnlohr-1520) (riscv32-buildroot-linux-uclibc-gcc.br_real (Buildroot 2023.02-145-gf6c5488ad2) 12.2.0, GNU ld (GNU Binutils) 2.38) #4 Sat Mar 25 09:20:08 EDT 2023
+[    0.000000] Machine model: riscv-minimal-nommu,qemu
+[    0.000000] earlycon: uart8250 at MMIO 0x10000000 (options '1000000')
+[    0.000000] printk: bootconsole [uart8250] enabled
+[    0.000000] Zone ranges:
+[    0.000000]   Normal   [mem 0x0000000080000000-0x0000000083ffefff]
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000080000000-0x0000000083ffefff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000080000000-0x0000000083ffefff]
+[    0.000000] riscv: base ISA extensions aim
+[    0.000000] riscv: ELF capabilities aim
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 16255
+[    0.000000] Kernel command line: earlycon=uart8250,mmio,0x10000000,1000000 console=ttyS0
+[    0.000000] Dentry cache hash table entries: 8192 (order: 3, 32768 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 4096 (order: 2, 16384 bytes, linear)
+[...]
+[    0.094783] printk: bootconsole [uart8250] disabled
+[    0.094783] printk: bootconsole [uart8250] disabled
+``m[    0.098349] Freeing unused kernel image (initmem) memory: 1464K
+[    0.098442] This architecture does not have kernel memory protection.
+[    0.098530] Run /init as init process
+
+Welcome to Buildroot
+buildroot login: root
+Jan  1 00:00:03 login[28]: root login on 'console'
+~ # ls
+coremark     duktapetest  fizzbuzz.js  hello_linux
+~ # halt
+~ # ls: /etc/init.d/S??*: No such file or directory
+umount: devtmpfs busy - remounted read-only
+umount: can't unmount /: Invalid argument
+The system is going down NOW!
+Sent SIGTERM to all processes
+~ # [   67.412651] reboot: System halted
+POWEROFF@0x000000000b6293da
+make[1]: Leaving directory '/home/obijuan/Develop/mini-rv32ima/mini-rv32ima'
+obijuan@JANEL:~/Develop/mini-rv32ima$
+```
+
