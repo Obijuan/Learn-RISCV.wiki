@@ -44,4 +44,10 @@ Aborted (core dumped)
 
 Este emulador tiene buena pinta, pero no me vale para hacer cosas básicas
 
+Este es otro emulador, pero me temo que pasa lo mismo. Sólo admite elfs... (aunque no estoy 100% seguro)  
 
+* https://github.com/thoughtpolice/rv32-sail
+
+Este otro funciona en el navegador... y tiene MUY BUENA PINTA... pero no permite cargar un .bin!!! o al menos no lo he encontrado!
+
+* https://cpulator.01xz.net/
