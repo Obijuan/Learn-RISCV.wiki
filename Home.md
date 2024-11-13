@@ -51,3 +51,6 @@ Este es otro emulador, pero me temo que pasa lo mismo. Sólo admite elfs... (aun
 Este otro funciona en el navegador... y tiene MUY BUENA PINTA... pero no permite cargar un .bin!!! o al menos no lo he encontrado!
 
 * https://cpulator.01xz.net/
+
+Siiii!!! Tiene una opción para cargar un fichero .bin en la memoria... y se puede desensamblar...
+Joder.. este emulador es muy muy muy bueno!! De momento es el que voy a usar!!!!
