@@ -54,3 +54,10 @@ Este otro funciona en el navegador... y tiene MUY BUENA PINTA... pero no permite
 
 Siiii!!! Tiene una opción para cargar un fichero .bin en la memoria... y se puede desensamblar...
 Joder.. este emulador es muy muy muy bueno!! De momento es el que voy a usar!!!!
+
+Es una putada porque NO es opensource... vaya mierda....
+
+* https://github.com/cnlohr/mini-rv32ima
+
+Este emulador es buenísimo, y corre linux. En su momento lo he probado...PERO me da la sensación de que hay que pasarle un ELF... Tengo que probarlo. Le he dado a compilar pero parece que se está bajando las fuentes del kernel y lo está compilando!!!
+
