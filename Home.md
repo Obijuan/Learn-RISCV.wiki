@@ -106,3 +106,58 @@ make[1]: Leaving directory '/home/obijuan/Develop/mini-rv32ima/mini-rv32ima'
 obijuan@JANEL:~/Develop/mini-rv32ima$
 ```
 
+Voy a probar con el baremetal...
+
+```bash
+obijuan@JANEL:~/Develop/mini-rv32ima$ make testbare
+make -C baremetal
+make[1]: Entering directory '/home/obijuan/Develop/mini-rv32ima/baremetal'
+../buildroot/output/host/bin/riscv32-buildroot-linux-uclibc-gcc -o baremetal.elf baremetal.c baremetal.S -fno-stack-protector -static-libgcc -fdata-sections -ffunction-sections -g -Os -march=rv32ima_zicsr -mabi=ilp32 -static -T flatfile.lds -nostdlib -Wl,--gc-sections
+/home/obijuan/Develop/mini-rv32ima/buildroot/output/host/riscv32-buildroot-linux-uclibc/bin/ld.real: warning: baremetal.elf has a LOAD segment with RWX permissions
+../buildroot/output/host/bin/riscv32-buildroot-linux-uclibc-objcopy baremetal.elf -O binary baremetal.bin
+../buildroot/output/host/bin/riscv32-buildroot-linux-uclibc-objdump -t baremetal.elf > baremetal.debug.txt
+../buildroot/output/host/bin/riscv32-buildroot-linux-uclibc-objdump -S baremetal.elf >> baremetal.debug.txt
+make[1]: Leaving directory '/home/obijuan/Develop/mini-rv32ima/baremetal'
+make -C mini-rv32ima testbare
+make[1]: Entering directory '/home/obijuan/Develop/mini-rv32ima/mini-rv32ima'
+./mini-rv32ima -f ../baremetal/baremetal.bin
+
+Hello world from RV32 land.
+main is at: 8000004c
+Assembly code: I'm an assembly function.
+Processor effective speed: 399 Mcyc/s
+
+POWEROFF@0x00000000006ad000
+make[1]: Leaving directory '/home/obijuan/Develop/mini-rv32ima/mini-rv32ima'
+obijuan@JANEL:~/Develop/mini-rv32ima$
+```
+
+Me he fijado en esta línea:
+
+```bash
+../buildroot/output/host/bin/riscv32-buildroot-linux-uclibc-objcopy baremetal.elf -O binary baremetal.bin
+```
+
+Parece que pasa el elf a binario... a ver si hay suerte... Voy a probar con mi addi.bin:
+
+Siiii.... He modificado `addi.s` para tener 2 instrucciones:
+
+```asm
+  addi x1,x0,0xaa
+  addi x2,x0,0xbb
+```
+
+Este es el resultado:
+
+
+```bash
+obijuan@JANEL:~/Develop/mini-rv32ima$ ./mini-rv32ima/mini-rv32ima -f addi.bin  -c 1 -s
+PC: 80000000 [0x0aa00093] Z:00000000 ra:00000000 sp:00000000 gp:00000000 tp:00000000 t0:00000000 t1:00000000 t2:00000000 s0:00000000 s1:00000000 a0:00000000 a1:83fff940 a2:00000000 a3:00000000 a4:00000000 a5:00000000 a6:00000000 a7:00000000 s2:00000000 s3:00000000 s4:00000000 s5:00000000 s6:00000000 s7:00000000 s8:00000000 s9:00000000 s10:00000000 s11:00000000 t3:00000000 t4:00000000 t5:00000000 t6:00000000
+PC: 80000004 [0x0bb00113] Z:00000000 ra:000000aa sp:00000000 gp:00000000 tp:00000000 t0:00000000 t1:00000000 t2:00000000 s0:00000000 s1:00000000 a0:00000000 a1:83fff940 a2:00000000 a3:00000000 a4:00000000 a5:00000000 a6:00000000 a7:00000000 s2:00000000 s3:00000000 s4:00000000 s5:00000000 s6:00000000 s7:00000000 s8:00000000 s9:00000000 s10:00000000 s11:00000000 t3:00000000 t4:00000000 t5:00000000 t6:00000000
+PC: 80000008 [0x00000000] Z:00000000 ra:000000aa sp:000000bb gp:00000000 tp:00000000 t0:00000000 t1:00000000 t2:00000000 s0:00000000 s1:00000000 a0:00000000 a1:83fff940 a2:00000000 a3:00000000 a4:00000000 a5:00000000 a6:00000000 a7:00000000 s2:00000000 s3:00000000 s4:00000000 s5:00000000 s6:00000000 s7:00000000 s8:00000000 s9:00000000 s10:00000000 s11:00000000 t3:00000000 t4:00000000 t5:00000000 t6:00000000
+obijuan@JANEL:~/Develop/mini-rv32ima$ 
+```
+
+Vemos que al ejecutarse la primera instrucción (en la dirección 0x80000000) se pone `ra` a 0xaa (x1). Y con la siguiente instrucción `sp` (x2) a 0xbb... ¡Ya simulo!
+
+Con esto puedo hacer prueba...
