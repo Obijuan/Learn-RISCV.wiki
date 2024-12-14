@@ -160,7 +160,7 @@ obijuan@JANEL:~/Develop/mini-rv32ima$
 
 Vemos que al ejecutarse la primera instrucción (en la dirección 0x80000000) se pone `ra` a 0xaa (x1). Y con la siguiente instrucción `sp` (x2) a 0xbb... ¡Ya simulo!
 
-Con esto puedo hacer prueba...
+Con esto puedo hacer pruebas...
 
 ## 2024-12-14
 
