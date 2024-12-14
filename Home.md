@@ -364,6 +364,19 @@ Este es el comando que voy a usar para desensamblar:
 riscv64-unknown-elf-objdump -b binary -m riscv -D -d  -M no-aliases --disassembler-color=on  addi.bin
 ```
 
+OK, ya lo he encontrado, el parámetro es `-M numeric`. Con esto salen los registros como x0, x1, etc... en vez de los nombres de la ABI:
 
+```bash
+obijuan@JANEL:~/Develop/Learn-RISCV/Log/2024-12-14$ riscv64-unknown-elf-objdump -b binary -m riscv -D -d  -M no-aliases -M numeric --disassembler-color=on   addi.bin
+
+addi.bin:     file format binary
+
+
+Disassembly of section .data:
+
+0000000000000000 <.data>:
+   0:   0aa00093                addi    x1,x0,170
+   4:   0bb00113                addi    x2,x0,187
+```
 
 
