@@ -188,4 +188,27 @@ Voy a leer la **documentación** para aprender más
 
 * https://sourceware.org/binutils/docs/bfd.html
 
+No he encontrado mucha información que me interese. Hay mucha información para programar en C y hacerte tus aplicaciones, pero de momento no me interesa
+
+#### Binutils
+
+Voy a echar un vistazo a este manual:
+
+* https://sourceware.org/binutils/docs/binutils.html
+
+Aquí se describen todas las utilidades... Voy a elegir alguna
+
+#### Objdump
+
+Esta utilidad sirve para mostrar información sobre ficheros objetos (y ejecutables)
+
+Partimos de este programa de prueba en ensamblador:
+
+* **addi.s**:
+```asm
+.text
+	
+  addi x1,x0,0xaa
+  addi x2,x0,0xbb
+```
 
