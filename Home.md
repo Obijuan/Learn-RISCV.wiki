@@ -161,3 +161,14 @@ obijuan@JANEL:~/Develop/mini-rv32ima$
 Vemos que al ejecutarse la primera instrucción (en la dirección 0x80000000) se pone `ra` a 0xaa (x1). Y con la siguiente instrucción `sp` (x2) a 0xbb... ¡Ya simulo!
 
 Con esto puedo hacer prueba...
+
+## 2024-12-14
+
+### Binutils
+
+Las BINutils de GNU tienen muchas utilidades para trabajar con código máquina, ensamblar, desensamblar... Quiero aprender a utilizarlas. He visto que en ubuntu se pueden instalar muy fácilmente de esta manera
+
+```bash
+sudo apt install binutils-riscv64-unknown-elf
+```
+
