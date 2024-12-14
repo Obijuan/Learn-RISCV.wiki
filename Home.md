@@ -212,3 +212,11 @@ Partimos de este programa de prueba en ensamblador:
   addi x2,x0,0xbb
 ```
 
+Lo ensamblamos con el Rars 1.6 desde la línea de comandos: `java -jar rars1_6.jar a  dump .text Binary addi.bin addi.s`
+
+```bash
+obijuan@JANEL:~/Develop/Learn-RISCV/Log/2024-12-14$ java -jar rars1_6.jar a  dump .text Binary addi.bin addi.s
+RARS 1.6  Copyright 2003-2019 Pete Sanderson and Kenneth Vollmar
+```
+
+
