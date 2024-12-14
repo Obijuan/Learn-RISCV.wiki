@@ -166,7 +166,7 @@ Con esto puedo hacer pruebas...
 
 ### Binutils
 
-Las BINutils de GNU tienen muchas utilidades para trabajar con código máquina, ensamblar, desensamblar... Quiero aprender a utilizarlas. He visto que en ubuntu se pueden instalar muy fácilmente de esta manera
+Las [BINutils de GNU](https://www.gnu.org/software/binutils/) tienen muchas utilidades para trabajar con código máquina, ensamblar, desensamblar... Quiero aprender a utilizarlas. He visto que en ubuntu se pueden instalar muy fácilmente de esta manera
 
 ```bash
 sudo apt install binutils-riscv64-unknown-elf
