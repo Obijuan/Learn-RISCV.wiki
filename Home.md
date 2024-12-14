@@ -219,4 +219,92 @@ obijuan@JANEL:~/Develop/Learn-RISCV/Log/2024-12-14$ java -jar rars1_6.jar a  dum
 RARS 1.6  Copyright 2003-2019 Pete Sanderson and Kenneth Vollmar
 ```
 
+Para desensamblar se utiliza `-d`. Pero si lo hacemos directamente se obtiene un error:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-RISCV/Log/2024-12-14$ riscv64-unknown-elf-objdump -d addi.bin
+riscv64-unknown-elf-objdump: addi.bin: file format not recognized
+```
+
+Hay que espeficiar el formato del fichero objeto. Objdump normalmente detecta este formato automáticamente, pero en este caso tenemos un fichero binario, sin ninguna cabecera con información
+
+Para conocer todos los formatos y arquitecturas de Objdump usamos el parámetro `-i`
+
+```bash
+obijuan@JANEL:~/Develop/Learn-RISCV/Log/2024-12-14$ riscv64-unknown-elf-objdump -i
+BFD header file version (2.42-1ubuntu1+6) 2.42
+elf64-littleriscv
+ (header little endian, data little endian)
+  riscv
+elf32-littleriscv
+ (header little endian, data little endian)
+  riscv
+elf32-bigriscv
+ (header big endian, data big endian)
+  riscv
+elf64-bigriscv
+ (header big endian, data big endian)
+  riscv
+pei-riscv64-little
+ (header little endian, data little endian)
+  riscv
+elf64-little
+ (header little endian, data little endian)
+  riscv
+elf64-big
+ (header big endian, data big endian)
+  riscv
+elf32-little
+ (header little endian, data little endian)
+  riscv
+elf32-big
+ (header big endian, data big endian)
+  riscv
+srec
+ (header endianness unknown, data endianness unknown)
+  riscv
+symbolsrec
+ (header endianness unknown, data endianness unknown)
+  riscv
+verilog
+ (header endianness unknown, data endianness unknown)
+  riscv
+tekhex
+ (header endianness unknown, data endianness unknown)
+  riscv
+binary
+ (header endianness unknown, data endianness unknown)
+  riscv
+ihex
+ (header endianness unknown, data endianness unknown)
+  riscv
+plugin
+ (header little endian, data little endian)
+
+         elf64-littleriscv elf32-littleriscv elf32-bigriscv elf64-bigriscv 
+   riscv elf64-littleriscv elf32-littleriscv elf32-bigriscv elf64-bigriscv
+
+         pei-riscv64-little elf64-little elf64-big elf32-little elf32-big srec 
+   riscv pei-riscv64-little elf64-little elf64-big elf32-little elf32-big srec
+
+         symbolsrec verilog tekhex binary ihex plugin 
+   riscv symbolsrec verilog tekhex binary ihex ------
+```
+
+Para desensamblar entonces hay que usar `-b binary` para indicar que el fichero está en formato binario (y por tanto no tiene cabeceras) y `-m riscv`. Además hay que usar `-D` para indicar que desensamble TODAS las secciones. Como el binario no tiene cabecera, supone por defecto que son datos (y por defecto los datos no se desensamblan)
+
+El comando para desensamblar es: `riscv64-unknown-elf-objdump -b binary -m riscv -D -d addi.bin`  
+
+```bash
+obijuan@JANEL:~/Develop/Learn-RISCV/Log/2024-12-14$ riscv64-unknown-elf-objdump -b binary -m riscv -D -d addi.bin
+
+addi.bin:     file format binary
+
+
+Disassembly of section .data:
+
+0000000000000000 <.data>:
+   0:   0aa00093                li      ra,170
+   4:   0bb00113                li      sp,187
+```
 
