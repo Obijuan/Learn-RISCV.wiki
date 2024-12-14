@@ -308,3 +308,62 @@ Disassembly of section .data:
    4:   0bb00113                li      sp,187
 ```
 
+Utilizando la opción `-M no-aliases` no se visualizan las pseudoinstrucciones, sino las instrucciones básicas:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-RISCV/Log/2024-12-14$ riscv64-unknown-elf-objdump -b binary -m riscv -D -d  -M no-aliases  addi.bin
+
+addi.bin:     file format binary
+
+
+Disassembly of section .data:
+
+0000000000000000 <.data>:
+   0:   0aa00093                addi    ra,zero,170
+   4:   0bb00113                addi    sp,zero,187
+```
+
+He visto en la documentación una opción para mostrar los registros con valores numéricos en vez de los nombres de la ABI, pero no me lo detecta. No sé si es porque en esta versión NO está implementando (que podría ser...)
+
+La opción es `-M gpr-names=numeric`
+
+Al probarla sale esto:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-RISCV/Log/2024-12-14$ riscv64-unknown-elf-objdump -b binary -m riscv -D -d  -M no-aliases  -M gpr-names=numeric  addi.bin
+
+addi.bin:     file format binary
+
+
+Disassembly of section .data:
+
+0000000000000000 <.data>:
+   0:   BFD: unrecognized disassembler option: gpr-names
+0aa00093                addi    ra,zero,170
+   4:   0bb00113                addi    sp,zero,187
+```
+
+La versión que tengo instalada de las binutils es:
+
+```bash
+obijuan@JANEL:~/Develop/Learn-RISCV/Log/2024-12-14$ riscv64-unknown-elf-objdump -v
+GNU objdump (2.42-1ubuntu1+6) 2.42
+Copyright (C) 2024 Free Software Foundation, Inc.
+This program is free software; you may redistribute it under the terms of
+the GNU General Public License version 3 or (at your option) any later version.
+This program has absolutely no warranty.
+```
+
+La documentación que estoy leyendo es para la 2.43.... podría ser eso... o no
+
+Con la opción `--disassembler-color=on` sale el código con resaltado de sintáxis...
+
+Este es el comando que voy a usar para desensamblar:
+
+```bash
+riscv64-unknown-elf-objdump -b binary -m riscv -D -d  -M no-aliases --disassembler-color=on  addi.bin
+```
+
+
+
+
