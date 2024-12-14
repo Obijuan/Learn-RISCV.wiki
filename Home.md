@@ -172,3 +172,9 @@ Las [BINutils de GNU](https://www.gnu.org/software/binutils/) tienen muchas util
 sudo apt install binutils-riscv64-unknown-elf
 ```
 
+Hay **documentación** de las binutils en estos enlaces:
+
+* https://sourceware.org/binutils/docs/
+* Wiki: https://sourceware.org/binutils/wiki/HomePage  
+
+
