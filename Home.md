@@ -381,5 +381,19 @@ Disassembly of section .data:
 
 Para mostrar los nemónicos en hexadecimal no encuentro la opción... bueno, de momento puedo vivir sin ello..
 
+#### Size
+
+Esta es la utilidad para mostrar el tamaño de las secciones
+
+```bash
+obijuan@JANEL:~/Develop/Learn-RISCV/Log/2024-12-14$ riscv64-unknown-elf-size --target=binary addi.bin
+   text    data     bss     dec     hex filename
+      0       8       0       8       8 addi.bin
+```
+
+#### Objcopy
+
+Utilidad para pasar el fichero objeto de un formato a otro
+
 
 
