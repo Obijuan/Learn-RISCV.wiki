@@ -178,4 +178,14 @@ Hay **documentación** de las binutils en estos enlaces:
 * **Wiki**: https://sourceware.org/binutils/wiki/HomePage  
 * **Wikipedia**: https://es.wikipedia.org/wiki/GNU_Binutils
 
+#### Biblioteca libBFD
+
+Biblioteca: Binary File Descriptor
+
+Esta biblioteca contiene todo lo necesario para trabajar con ficheros objeto, que están en código máquina. Todas las herramientas que tienen que realizar operaciones con ficheros objetos usan esta biblioteca
+
+Voy a leer la **documentación** para aprender más
+
+* https://sourceware.org/binutils/docs/bfd.html
+
 
