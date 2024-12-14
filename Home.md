@@ -379,4 +379,7 @@ Disassembly of section .data:
    4:   0bb00113                addi    x2,x0,187
 ```
 
+Para mostrar los nemónicos en hexadecimal no encuentro la opción... bueno, de momento puedo vivir sin ello..
+
+
 
