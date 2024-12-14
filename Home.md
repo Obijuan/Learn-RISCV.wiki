@@ -175,6 +175,7 @@ sudo apt install binutils-riscv64-unknown-elf
 Hay **documentación** de las binutils en estos enlaces:
 
 * https://sourceware.org/binutils/docs/
-* Wiki: https://sourceware.org/binutils/wiki/HomePage  
+* **Wiki**: https://sourceware.org/binutils/wiki/HomePage  
+* **Wikipedia**: https://es.wikipedia.org/wiki/GNU_Binutils
 
 
