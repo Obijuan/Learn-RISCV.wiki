@@ -128,3 +128,15 @@ Convertir los siguientes números decimales a **binario** y **hexadecimal**: 102
                                           [1]  -----
                                                0
 ```   
+
+* **1024**. Binario:
+
+```
+1024 | 2
+ 02  -----
+  04   512 | 2
+  [0]  11  ------
+        12   256 | 2
+        [0]      -----
+```
+
