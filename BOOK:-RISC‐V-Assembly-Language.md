@@ -14,7 +14,7 @@ Las herramientas que proporciona están en esta carpeta: [rv](https://github.com
 
 ## Problema 1
 
-Convertir los siguientes números binarios a decimal
+Convertir los siguientes números binarios a **decimal**
 
 * **010111110110111** = 8192 + 2048 + 1024 + 512 + 256 + 128 + 32 + 16 + 4 + 2 + 1 = **12215**
 
@@ -38,5 +38,25 @@ Convertir los siguientes números binarios a decimal
 |Bit| 0  |  1 | 0 | 0 |0 |0 | 0| 0| 0| 0| 0|
 
 ## Problema 2
+
+Convertir los números anteriores de binario a **hexadecimal**
+
+* **010111110110111** = **0x2FB7**
+
+|010 | 1111 | 1011 | 0111 |
+|----|------|------|------|
+| 2  |   F  |  B   |  7   |
+
+**011111111** = **0x0FF**
+
+| 0 | 1111 | 1111 |
+|---|------|------|
+| 0 |  F   |   F  |
+
+* **01000000000** = **0x200**
+
+| 010 | 0000 | 0000 |
+|-----|------|------|
+|  2  |  0   |   0  |
 
 
