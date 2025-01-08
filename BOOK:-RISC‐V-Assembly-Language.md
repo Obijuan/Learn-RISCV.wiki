@@ -265,3 +265,7 @@ Convertir los siguientes números en hexadecimal a **binario**: 5567, ABABAB, F0
 |-----|-------|------|
 | 1111| 1100  | 1100 | 
 
+## Problema 8
+
+Convierte los siguientes números en hexacedimal a **decimal**: A0, B0, C0, D0, E0, F0, 400, 10000
+
