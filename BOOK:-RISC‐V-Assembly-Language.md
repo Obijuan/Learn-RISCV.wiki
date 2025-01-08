@@ -269,3 +269,26 @@ Convertir los siguientes números en hexadecimal a **binario**: 5567, ABABAB, F0
 
 Convierte los siguientes números en hexacedimal a **decimal**: A0, B0, C0, D0, E0, F0, 400, 10000
 
+* **0xA0**: 16 * 10 + 0 = 160
+* **0xB0**: 16 * 11 + 0 = 176
+* **0xC0**: 16 * 12 + 0 = 192
+* **0xD0**: 16 * 13 + 0 = 208
+* **0xE0**: 16 * 14 + 0 = 224
+* **0xF0**: 16 * 15 + 0 = 240
+* **0x400**: 16*16*4 + 0 + 0 = 1024
+* **0x10000**: 16*16*16*16*1 + 0 + 0 + 0 + 0 = 65536
+
+## Problema 9
+
+Sumar los siguientes números en binario. Dar la respuesta en binario y en hexadecimal
+
+```
+111111111111111
+0111111111111111
+0000101010101011
+----------------
+1000101010101010
+```
+* 1000_1010_1010_1010: 0x8AAA
+
+
