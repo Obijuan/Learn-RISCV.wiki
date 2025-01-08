@@ -399,5 +399,5 @@ Utilidad para pasar el fichero objeto de un formato a otro
 
 Hoy he recibido el libro "RISC-V Assembly Language" de Antohony J. Dos Reis. El libro es muy básico. Tal vez pensado para gente que empieza desde cero. Utiliza sus propias herramientas: El ensamblador rv, que te lo envía por correo. No he encotrado las fuentes... una pena. El contenido del fichero recibido lo he metido en este repo: [rv](https://github.com/Obijuan/Learn-RISCV/tree/main/Book-Dos-Reis/rv)  
 
-
+Los experimentos los estoy poniendo en esta otra parte de la wiki: [RISCV Assembly Language](https://github.com/Obijuan/Learn-RISCV/wiki/BOOK:-RISC%E2%80%90V-Assembly-Language)  
 
