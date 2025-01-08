@@ -206,6 +206,7 @@ Convertir los siguientes números decimales a **binario** y **hexadecimal**: 102
                                      1  | 2
                                     [1]    ----
                                           0
+```
 
 * **16**. Binario: **1_0000**. Hex: **0x10**
 
