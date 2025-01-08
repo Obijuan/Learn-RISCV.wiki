@@ -47,7 +47,7 @@ Convertir los números anteriores de binario a **hexadecimal**
 |----|------|------|------|
 | 2  |   F  |  B   |  7   |
 
-**011111111** = **0x0FF**
+* **011111111** = **0x0FF**
 
 | 0 | 1111 | 1111 |
 |---|------|------|
