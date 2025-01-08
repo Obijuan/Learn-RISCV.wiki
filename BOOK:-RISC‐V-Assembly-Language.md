@@ -3,6 +3,7 @@
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)  
+* [Capítulo 1: Numbering Systems](#cap%C3%ADtulo-1-numbering-systems)  
 
 # Introducción
 
