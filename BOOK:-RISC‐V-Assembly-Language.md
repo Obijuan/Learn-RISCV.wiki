@@ -341,4 +341,6 @@ Restar los números anteriores
 ```
 * 0011_1111_1111_1110: 0x3FFE
 
+## Problema 11
+
 
