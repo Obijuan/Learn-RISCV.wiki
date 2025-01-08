@@ -99,3 +99,32 @@ Calcular el rango de los números en complemento a dos de **5 bits**, **9 bits**
 * **Signed 9 bits**: (1_0000_0000 -> 0_1111_1111): [-256,255] 
 * **Signed 11 bits**: (1_00_0000_0000 -> 0_11_1111_1111): [1024,1023]
 
+## Problema 6
+
+Convertir los siguientes números decimales a **binario** y **hexadecimal**: 1023, 1024, 1025, 255, 16
+
+* **1023**. Lo calculamos manualmente: **11_1111_1111**. Hex: **0x3FF**
+
+```
+1023 | 2
+ 02  ----
+  03  511 | 2
+  [1] 11  -----
+       11   255 | 2
+       [1]  05  -----
+             15   127 | 2
+             [1]   07 -----
+                   [1] 63 | 2
+                       03  -----
+                       [1] 31 | 2
+                           11  ----
+                           [1]   15 | 2
+                                [1] -----
+                                    7 | 2
+                                   [1] -----
+                                        3 | 2
+                                       [1] -----
+                                           1 | 2
+                                          [1]  -----
+                                               0
+```   
