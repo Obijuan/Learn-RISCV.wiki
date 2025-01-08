@@ -59,4 +59,43 @@ Convertir los números anteriores de binario a **hexadecimal**
 |-----|------|------|
 |  2  |  0   |   0  |
 
+## Problema 3
+
+Sumar 0x8000 (-32768) y 0xFFFF (-1). Representar el resultado en 16 bits. ¿Qué signo tiene? ¿Cual es el signo del resultado real? ¿Por qué hay discrepancia entre los resultados calculados y el verdadero?
+
+* **Resultado calculado**: Hacemos una suma hexadecimal normal:
+
+```
+ 8000
+ FFFF
+ ----
+17FFF
+```
+El resultado tiene 17 bits. Como nos piden que se quede a 16 bits, el resultado calculado es **0x7FFF**
+
+* **Resultado en binario**: 0111_1111_1111_1111
+ 
+| 7   | F   | F    | F    |
+|-----|-----|------|------|
+|0111 |1111 | 1111 | 1111 |
+
+* El resultado tiene  **signo positivo**
+
+* El resultado real, si lo calculamos en decimal, sería: -32768 - 1 = -32769. Es decir, es un resultado negativo
+* La discrepacia es debido a que hay un overflow. El número obtenido NO se puede representar en 16 bits, y por tanto el resultado es incorrecto
+
+## Problema 4
+
+¿Cuál es el rango de los números sin signo de 12 bits, y cuál es el rango de los números con signo de 12 bits?
+
+* **Unsigned 12 bits**: Rango: 0 -> 4095
+* **Signed 12 bits**: Rango: -2048 -> 2047 (1000_0000_0000 -> 0111_1111_1111)  
+
+## Problema 5
+
+Calcular el rango de los números en complemento a dos de **5 bits**, **9 bits** y **11 bits**
+
+* **Signed 5 bits**: (1_0000 -> 0_1111): [-16, 15]  
+* **Signed 9 bits**: (1_0000_0000 -> 0_1111_1111): [-256,255] 
+* **Signed 11 bits**: (1_00_0000_0000 -> 0_11_1111_1111): [1024,1023]
 
