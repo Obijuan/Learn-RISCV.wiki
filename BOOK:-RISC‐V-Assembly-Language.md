@@ -343,4 +343,57 @@ Restar los números anteriores
 
 ## Problema 11
 
+Sumar el siguiente par de números hexadecimales
+
+```
+11111111
+0FFFFFFFF
+000000001
+---------
+100000000
+```
+
+```
+ 996
+ 959
+---
+12EF
+```
+
+## Problema 12
+
+Restar los números hexadecimales anteriores. Dar el resultado en hexadecimal y decimal
+
+```
+0FFFFFFFF
+000000001
+---------
+0FFFFFFFE
+```
+
+| 8  |  7 | 6 | 5 | 4 | 3* | 2 | 1 | 0 |
+|----|----|---|---|---|---|---|---|---|
+| 0  | F  | F | F | F | F | F | F | E |
+
+* **0FFFFFFFE**: (0 * 16**8) + (15 * 16**7) + (15 * 16**6) + (15 * 16**5) + (15 * 16**4) + (15 * 16**3) + (15 * 16**2) + (15 * 16**1) + (14) =  
+4294967294
+
+```
+ 996
+ 959
+  1
+ ---
+ 03D
+```
+
+
+| 2 | 1 | 0 |
+|---|---|---|
+| 0 | 3 | D |
+
+* **03D**: (0 * 16**2) + (3 * 16**1) + (13) = 61
+
+## Problema 13
+
+Escribir el número decimal -73 en complemento a 2 de 16 bits
 
