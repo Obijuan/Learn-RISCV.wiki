@@ -475,4 +475,8 @@ Lo descomponemos en potencias de 2:
 
 * 0.75 = 0.5 + 0.25 = (0 * 2**0) + (1 * 2 ** -1) + (1 * 2 ** -2) = 0.11 (binario)
 
+## Problema 18
+
+Convertir 0.1 (decimal) a binario
+
 🚧️ TODO 🚧️
