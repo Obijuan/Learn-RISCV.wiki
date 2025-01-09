@@ -397,3 +397,6 @@ Restar los números hexadecimales anteriores. Dar el resultado en hexadecimal y 
 
 Escribir el número decimal -73 en complemento a 2 de 16 bits
 
+TODO
+
+
