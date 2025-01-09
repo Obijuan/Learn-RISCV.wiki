@@ -479,4 +479,63 @@ Lo descomponemos en potencias de 2:
 
 Convertir 0.1 (decimal) a binario
 
+| Pos | 0 | -1 | -2  | -3    | -4     |
+|-----|---|----|-----|-------|--------|
+| Peso| 1 | 0.5| 0.25| 0.125 | 0.0625 |
+
+Lo hago aplicando la cuenta de la vieja... Los 3 primeros dígitos tras el punto deben ser 0, para no superar la cantidad de 0.1:
+
+* 0.0001 (bin) = 0.0625 (dec) < 0.1
+
+Hay que sumar más términos para acercarnos a 0.1
+
+* 0.00011 (bin) = (2 ** -4) + (2 ** -5) = 0.09375 < 0.1
+
+Añadimos otro término más:
+
+* 0.000111 (bin) = (2 ** -4) + (2 ** -5) + (2 ** -6) = 0.109375 > 0.1. ¡Nos pasamos! Por tanto ese dígito es 0
+
+* 0.000110 (bin) = (2 ** -4) + (2 ** -5) = 0.09375 < 0.1
+
+Añadimos otro término más:
+
+* 0.0001101 (bin) = (2 ** -4) + (2 ** -5) + (2 ** -7) = 0.1015625 > 0.1. ¡Nos pasamos! Por tanto ese bit es 0
+
+* 0.0001100 (bin) = (2 ** -4) + (2 ** -5) = 0.09375 < 0.1
+
+Añadimos otro término más:
+
+* 0.00011001 (bin) = (2 ** -4) + (2 ** -5) + (2 ** -8) = 0.09765625 < 0.1
+
+Añadimos otro término más:
+
+* 0.000110011 (bin) = (2 ** -4) + (2 ** -5) + (2 ** -8) + (2 ** -9) = 0.099609375 < 0.1
+
+Añadimos otro término más:
+
+* 0.0001100111 (bin) = (2 ** -4) + (2 ** -5) + (2 ** -8) + (2 ** -9) + (2** -10) = 0.1005859375 > 0.1. ¡Nos pasamos! Por tanto ese bit es 0
+* 0.0001100110 (bin) = (2 ** -4) + (2 ** -5) + (2 ** -8) + (2 ** -9) = 0.099609375 < 0.1
+
+Añadimos otro término más:
+* 0.00011001101 (bin) = (2 ** -4) + (2 ** -5) + (2 ** -8) + (2 ** -9) + (2 ** -11) = 0.10009765625 > 0.1. ¡Nos pasamos! Por tanto ese bit es 0
+* 0.00011001100 (bin) = (2 ** -4) + (2 ** -5) + (2 ** -8) + (2 ** -9) = 0.099609375 < 0.1  
+
+Añadimos otro término más:
+* 0.000110011001 (bin) = (2 ** -4) + (2 ** -5) + (2 ** -8) + (2 ** -9) + (2 ** -12) = 0.099853515625 < 0.1  
+* 0.0001100110011 (bin) = (2 ** -4) + (2 ** -5) + (2 ** -8) + (2 ** -9) + (2 ** -12) + (2**-13) = 0.0999755859375 < 0.1 
+
+La respuesta es: 0.1 (dec) = 0.0001100110011.... (bin). Lo podemos aproximar todo lo que queramos... pero parece que nunca llegaremos al resultado exacto!!
+
+## Problema 19
+
+Convertir los siguientes números en octal (base 8) a decimal: 123, 777, 100
+
+🚧️ TODO 🚧️
+
+## Problema 20
+
+Convertir los siguientes números en base 9 a octal (base 8): 123, 777, 100
+
+
+
 🚧️ TODO 🚧️
