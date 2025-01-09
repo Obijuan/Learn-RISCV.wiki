@@ -530,7 +530,9 @@ La respuesta es: 0.1 (dec) = 0.0001100110011.... (bin). Lo podemos aproximar tod
 
 Convertir los siguientes números en octal (base 8) a decimal: 123, 777, 100
 
-🚧️ TODO 🚧️
+* 123 (octal) = (1 * 8**2) + (2 * 8**1) + (3) =  83
+* 777 (octal) = (7 * 8**2) + (7 * 8**1) + (7) = 511
+* 100 (octal) = (1 * 8**2) = 16
 
 ## Problema 20
 
