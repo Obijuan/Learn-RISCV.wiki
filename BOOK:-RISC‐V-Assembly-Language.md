@@ -538,6 +538,41 @@ Convertir los siguientes números en octal (base 8) a decimal: 123, 777, 100
 
 Convertir los siguientes números en base 9 a octal (base 8): 123, 777, 100
 
+La conversión la hacemos en dos partes. Primero pasamos a decimal, y luego a octal
 
+* 123 (base 9) = (1 * 9**2) + (2 * 9**1) + (3) = 102 = 146 (base 8)
 
-🚧️ TODO 🚧️
+```
+102 | 8
+ 22 |-----
+ [6]   12 | 8
+       [4] -----
+            1  | 8
+           [1] -----
+                 0
+```
+
+* 777 (base 9) = (7 * 9**2) + (7 * 9**1) + (7) = 637 = 1175 (base 8)
+
+```
+637 | 8
+ 77 -----
+ [5]   79 | 8
+       [7] ----
+            9  | 8
+           [1] ----
+                1 | 8
+               [1] ---
+                    0
+```
+
+* 100 (base 9) = (1 * 9**2) = 18 = 22 (Base 8)
+
+```
+18  | 8
+[2]  ----
+     2 | 8
+    [2] ----
+         0
+```
+
