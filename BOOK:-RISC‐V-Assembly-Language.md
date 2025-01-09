@@ -397,6 +397,60 @@ Restar los números hexadecimales anteriores. Dar el resultado en hexadecimal y 
 
 Escribir el número decimal -73 en complemento a 2 de 16 bits
 
+* Pasamos primero el número 73 a binario
+
+```
+73 | 2
+13  ----
+[1]   36  | 2
+      16  ----
+      [0]  18 | 2
+           [0] ----
+                9  | 2
+               [1]  -----
+                     4 | 2
+                    [0]  -----
+                         2 | 2
+                        [0] ----
+                             1 | 2
+                            [1] ----
+                                 0
+```
+
+* 73 = 100_1001
+* Extendemos a 16 bits. 73 = 0000_0000_0100_1001
+* Ahora complementamos todos los bits: 1111_1111_1011_0110
+* Y sumamos 1:
+
+```
+1111_1111_1011_0110
+0000_0000_0000_0001
+-------------------
+1111_1111_1011_0111
+```
+
+* -73 = 1111_1111_1011_0111
+
+## Problema 14
+
+Añadir el siguiente término de esta secuencia: 1000, 22, 20, 13, 12, 11, 10... ?
+
+Este es un problema difícil. El primero problema que encontramos es..  ¿En qué base están expresados los números?. Normalmente suponemos que los números siempre están en la misma base. Según ese razonamiento, no pueden estar en binario. Podrían ser números decimales o hexadecimales...  Con este razonamiento no he llegado a ninguna conclusión
+
+Sin embargo luego me he dado cuenta de que tal vez estén en bases diferentes. He supuesto que el primero estaba en base 2 (binario). Es el número 8. El siguiente número no puede estar en base 3... ¿Tal vez en base 3?. 
+
+* 22 (en base 3) = 2 * 3**1 + 2 = 8. Obtenemos también el número 8... tal vez sea casualidad. Probamos con el siguiente
+* 20 (en base 4) = 2 * 4**1 + 0 = 8. Otra vez el 8... 
+* 13 (en base 5) = 1 * 5**1 + 3 = 8.  Esto no puede ser una casualidad...
+* 12 (en base 6) = 1 * 6**1 + 2 = 8
+* 10 (en base 7) = 1 * 7**1 + 0 = 8
+
+Por tanto el siguiente número debería ser el 8 en base 8, que es el propio 8. Así que la respuesta es 8
+
+La secuencia es:
+
+* 8 (base 10) = 1000 (base 2), 22 (base 3), 20 (base 4), 13 (base 5), 12 (base 6), 11 (base 7), 10 (base 8), 8 (base 9) 
+
+## Problema 15
+
 TODO
-
-
