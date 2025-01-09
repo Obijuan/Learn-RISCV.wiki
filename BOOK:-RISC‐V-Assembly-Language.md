@@ -453,4 +453,26 @@ La secuencia es:
 
 ## Problema 15
 
-TODO
+Convertir 0.111 de binario a decimal
+
+| Pos | 0 | -1 | -2  | -3    |
+|-----|---|----|-----|-------|
+| Peso| 1 | 0.5| 0.25| 0.125 |
+
+* 0.111 = (0 * 2**0) + (1 * 2**-1) + (1 * 2**-2) + (1 * 2**-3) = 0.875
+
+## Problema 16
+
+Convertir 0.5 (decimal) a binario
+
+Lo podemos hacer directamente descomponiendo 0.5 en potencias de 2: 0.5 = (0 * 2**0) + (1 * 2**-1) = 0.1 (binario)
+
+## Problema 17 
+
+Convertir 0.75 (decimal) a binario
+
+Lo descomponemos en potencias de 2:
+
+* 0.75 = 0.5 + 0.25 = (0 * 2**0) + (1 * 2 ** -1) + (1 * 2 ** -2) = 0.11 (binario)
+
+🚧️ TODO 🚧️
